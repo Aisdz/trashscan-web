@@ -1,0 +1,23 @@
+{
+"plastic":{"color":"#2b6cb0","cn":{"ru":"синий","en":"blue"},
+ "prep":{"ru":"Опорожни, ополосни, сомни бутылку и закрой крышкой. Смотри маркировку: PET (1) и HDPE (2) принимают чаще всего.","en":"Empty, rinse, squash the bottle and put the cap back on. Check the marking: PET (1) and HDPE (2) are accepted most often."},
+ "where":{"ru":"Контейнер для пластика или пункт приёма вторсырья.","en":"Plastic container or a recycling point."}},
+"glass":{"color":"#2f855a","cn":{"ru":"зелёный","en":"green"},
+ "prep":{"ru":"Опорожни и ополосни, сними крышки. Не смешивай с керамикой, зеркалами и лампами.","en":"Empty, rinse, remove lids. Don't mix with ceramics, mirrors or light bulbs."},
+ "where":{"ru":"Контейнер для стекла или пункт приёма вторсырья.","en":"Glass container or a recycling point."}},
+"paper_cardboard":{"color":"#d69e2e","cn":{"ru":"жёлтый","en":"yellow"},
+ "prep":{"ru":"Только сухая и чистая бумага. Разбери и сложи коробки, жирные и мокрые куски (например, от пиццы) не годятся.","en":"Dry and clean paper only. Flatten boxes; greasy or wet pieces (e.g. pizza boxes) don't qualify."},
+ "where":{"ru":"Контейнер для бумаги или пункт приёма макулатуры.","en":"Paper container or a waste-paper collection point."}},
+"metal":{"color":"#718096","cn":{"ru":"серый","en":"grey"},
+ "prep":{"ru":"Опорожни и ополосни банку. Аэрозольные баллончики сдавай только пустыми.","en":"Empty and rinse the can. Hand in aerosol cans only when completely empty."},
+ "where":{"ru":"Контейнер для металла или пункт приёма металлолома.","en":"Metal container or a scrap-metal point."}},
+"battery":{"color":"#c53030","cn":{"ru":"красный","en":"red"},
+ "prep":{"ru":"Не выбрасывай в обычный бак: внутри опасные вещества. Литиевые элементы лучше заклеить скотчем на контактах.","en":"Never put it in the regular bin: it contains hazardous materials. Tape the terminals of lithium cells."},
+ "where":{"ru":"Специальный ящик для батареек или пункт приёма опасных отходов.","en":"A dedicated battery box or a hazardous-waste collection point."}},
+"organic":{"color":"#8b5e34","cn":{"ru":"коричневый","en":"brown"},
+ "prep":{"ru":"Освободи от упаковки и пакетов. Подходят остатки еды и растительные отходы.","en":"Remove packaging and bags. Food leftovers and plant waste only."},
+ "where":{"ru":"Компост, а если раздельного сбора органики нет, общий контейнер.","en":"Compost, or the general bin if there is no separate organic collection."}},
+"textile":{"color":"#805ad5","cn":{"ru":"фиолетовый","en":"purple"},
+ "prep":{"ru":"Чистое и сухое, в закрытом пакете. Если вещь ещё пригодна для носки, лучше отдай.","en":"Clean and dry, in a closed bag. If it's still wearable, donate it instead."},
+ "where":{"ru":"Контейнер для одежды, благотворительность или пункт приёма текстиля.","en":"Clothes container, charity, or a textile collection point."}}
+}

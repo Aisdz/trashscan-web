@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block page %}live{% endblock %}
+{% block content %}
+<section class="page-intro"><div><h1 data-i18n="live.title"></h1><p class="lead" data-i18n="live.subtitle"></p></div><span class="status-tag" id="cameraStatus" data-i18n="live.off"></span></section>
+<div class="live-layout">
+ <section class="panel camera-panel"><div class="camera-stage"><video id="video" autoplay playsinline muted></video><div class="camera-off" id="cameraOff"><div class="empty-orbit"><span data-icon="camera"></span></div><h3 data-i18n="live.startTitle"></h3><p data-i18n="live.startText"></p></div><div class="camera-corners" aria-hidden="true"></div><div class="camera-overlay"><span id="cameraMaterial"></span><span id="timing"></span></div></div><div class="camera-controls"><span class="muted"><span data-icon="shield"></span><span data-i18n="live.private"></span></span><button id="toggle" class="button primary"><span data-icon="camera"></span><span id="toggleLabel" data-i18n="live.start"></span></button></div><div id="cameraError" class="notice error" hidden role="alert"></div></section>
+ <section class="panel live-scores"><div class="panel-heading"><h2 data-i18n="live.scores"></h2><span class="small-label">7 <span data-i18n="live.materials"></span></span></div><div class="live-result" id="topResult"><span id="resultIcon" class="material-icon"></span><div><span class="small-label" data-i18n="live.current"></span><h3 id="label" role="status"></h3></div></div><div id="scores"></div><div class="live-action"><button id="liveAdd" class="button primary full" disabled><span data-icon="plus"></span><span data-i18n="plan.add"></span></button><button id="freezeFrame" class="button secondary full" disabled><span data-icon="scan"></span><span data-i18n="live.freeze"></span></button></div><p class="muted" data-i18n="live.hint"></p><div id="liveGuide" class="preparation" hidden></div></section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/live.js?v=20261119"></script>{% endblock %}

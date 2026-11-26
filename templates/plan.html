@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block page %}plan{% endblock %}
+{% block content %}
+<section class="page-intro"><div><h1 data-i18n="plan.title"></h1><p class="lead" data-i18n="plan.subtitle"></p></div><button id="exportPlan" class="button secondary"><span data-icon="download"></span><span data-i18n="plan.export"></span></button></section>
+<div class="plan-layout">
+ <section class="panel"><div class="panel-heading"><h2 data-i18n="plan.items"></h2><span id="planProgress" class="status-tag"></span></div><form id="planForm" class="plan-form" novalidate><label class="visually-hidden" for="planMaterial" data-i18n="plan.material"></label><select id="planMaterial" required></select><button type="submit" class="button primary"><span data-icon="plus"></span><span data-i18n="action.add"></span></button></form><div id="planItems" class="plan-items"></div><div id="planEmpty" class="empty-state" hidden><div class="empty-orbit small"><span data-icon="bag"></span></div><h3 data-i18n="plan.empty"></h3><p data-i18n="plan.emptyText"></p><a class="button primary" href="/" data-i18n="plan.scan"></a></div><div class="plan-footer"><span data-icon="shield"></span><span data-i18n="plan.local"></span><button id="clearCompleted" class="text-link" data-i18n="plan.clearCompleted"></button></div></section>
+ <section><div class="panel-heading"><div><h2 data-i18n="plan.stops"></h2><p data-i18n="plan.algorithm"></p></div><span id="stopCount" class="round-count"></span></div><div id="recommendations"></div></section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/plan.js?v=20261119"></script>{% endblock %}

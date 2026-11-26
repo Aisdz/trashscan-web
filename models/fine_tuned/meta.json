@@ -1,0 +1,21 @@
+{
+  "created": "2026-11-07T11:58:56.833422+00:00",
+  "model_kind": "keras_classifier",
+  "classes": [
+    "battery",
+    "glass",
+    "metal",
+    "organic",
+    "paper_cardboard",
+    "plastic",
+    "textile"
+  ],
+  "img_size": 224,
+  "preprocess": "same as inference.load_image; raw 0-255",
+  "backbone": "ConvNeXtTiny last stage fine-tuned",
+  "head": "softmax initialized from v1",
+  "train": "Collected training users + class-balanced original training replay",
+  "n_train": 586,
+  "tensorflow": "2.21.0",
+  "sklearn": "1.6.1"
+}

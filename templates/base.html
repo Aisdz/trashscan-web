@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <meta name="theme-color" content="#202c40">
+ <title>{% block title %}TrashScan · Алматы{% endblock %}</title>
+ <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='12' fill='%23202c40'/%3E%3Cpath d='M11 25C9 12 21 10 30 10c0 12-4 22-16 19l10-13' fill='none' stroke='%23dce8fa' stroke-width='3'/%3E%3C/svg%3E">
+ <link rel="stylesheet" href="/static/style.css?v=20261119">
+ {% block head %}{% endblock %}
+</head>
+<body data-page="{% block page %}{% endblock %}">
+ <a class="skip-link" href="#main" data-i18n="shell.skip"></a>
+ <aside class="sidebar" id="sidebar"></aside>
+ <div class="workspace">
+  <header class="topbar" id="topbar"></header>
+  <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+ </div>
+ <div class="toast" id="toast" role="status" hidden></div>
+ <dialog id="materialDialog" class="material-dialog"><div id="dialogBody"></div></dialog>
+ <script src="/static/common.js?v=20261119"></script>
+ {% block scripts %}{% endblock %}
+</body>
+</html>

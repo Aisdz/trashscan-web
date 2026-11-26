@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block page %}map{% endblock %}
+{% block head %}<link rel="stylesheet" href="/static/vendor/leaflet.css"><link rel="stylesheet" href="/static/vendor/MarkerCluster.css">{% endblock %}
+{% block content %}
+<section class="page-intro"><div><h1 data-i18n="map.title"></h1><p class="lead" data-i18n="map.subtitle"></p></div><div class="origin-actions"><button id="pickOriginBtn" class="button secondary" aria-pressed="false"><span data-icon="pin"></span><span data-i18n="map.pickOrigin"></span></button><button id="locateBtn" class="button primary"><span data-icon="locate"></span><span data-i18n="map.nearMe"></span></button></div></section>
+<section id="geoStatus" class="geo-status" hidden><p id="geoMessage" role="status"></p><div class="geo-status-actions"><button id="geoRetry" class="text-link" hidden data-i18n="action.retry"></button><button id="clearOrigin" class="text-link" hidden data-i18n="map.clearOrigin"></button></div></section>
+<section class="directory-toolbar panel">
+ <div class="directory-search"><span data-icon="search"></span><input type="search" id="locationSearch" data-placeholder="map.search" aria-label="Поиск пунктов"><kbd>/</kbd></div>
+ <select id="locationSort" aria-label="Сортировка"><option value="name" data-i18n="map.sortName"></option><option value="rating" data-i18n="map.sortRating"></option><option value="distance" data-i18n="map.sortDistance"></option></select>
+ <button id="favoritesOnly" class="button subtle" aria-pressed="false"><span data-icon="heart"></span><span data-i18n="map.savedOnly"></span></button>
+</section>
+<div id="mapFilters" class="filter-pills" aria-label="Материалы"></div>
+<div class="directory-layout">
+ <section class="panel directory-list"><div class="list-heading"><span id="locationStatus" role="status" data-i18n="map.loading"></span><button id="resetFilters" class="text-link" data-i18n="map.reset"></button></div><div id="locationCards" class="location-cards"></div><div id="directoryEmpty" class="empty-state" hidden><span data-icon="search"></span><h3 data-i18n="map.empty"></h3><p data-i18n="map.emptyHint"></p></div><button id="loadMore" class="button secondary full" hidden data-i18n="map.more"></button></section>
+ <section class="map-column"><div class="map-frame"><div id="map"></div><div class="map-label"><i class="live-dot"></i><span data-i18n="map.layer"></span></div><div id="mapOffline" class="map-offline" hidden><span data-icon="map"></span><h3 data-i18n="map.unavailable"></h3><p data-i18n="map.offlineHint"></p><button id="mapRetry" class="button secondary" data-i18n="action.retry"></button></div></div><p class="map-note" data-i18n="map.note"></p></section>
+</div>
+{% endblock %}
+{% block scripts %}<script src="/static/vendor/leaflet.js"></script><script src="/static/vendor/leaflet.markercluster.js"></script><script src="/static/map.js?v=20261119"></script>{% endblock %}

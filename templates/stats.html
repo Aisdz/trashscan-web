@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block page %}stats{% endblock %}
+{% block content %}
+<section class="page-intro"><div><h1 data-i18n="stats.title"></h1><p class="lead" data-i18n="stats.subtitle"></p></div><button id="refreshStats" class="button secondary"><span data-icon="refresh"></span><span data-i18n="stats.refresh"></span></button></section>
+<div class="metric-grid"><div class="metric-card"><span class="metric-icon" data-icon="image"></span><span data-i18n="stats.photos"></span><strong id="statTotal">—</strong><small data-i18n="stats.photosNote"></small></div><div class="metric-card"><span class="metric-icon coral" data-icon="users"></span><span data-i18n="stats.users"></span><strong id="statUsers">—</strong><small data-i18n="stats.usersNote"></small></div><div class="metric-card"><span class="metric-icon purple" data-icon="check"></span><span data-i18n="stats.agreement"></span><strong id="statAgreement">—</strong><small data-i18n="stats.agreementNote"></small></div><div class="metric-card"><span class="metric-icon blue" data-icon="pin"></span><span data-i18n="stats.locations"></span><strong class="location-count">—</strong><small data-i18n="stats.locationsNote"></small></div></div>
+<div id="statsError" class="notice error" role="alert" hidden></div>
+<div class="stats-layout"><section class="panel"><div class="panel-heading"><h2 data-i18n="stats.distribution"></h2><span class="small-label" data-i18n="stats.byMaterial"></span></div><div id="classChart" class="data-bars"></div></section><section class="panel"><div class="panel-heading"><h2 data-i18n="stats.activity"></h2><span class="small-label" data-i18n="stats.recentDays"></span></div><div id="activityChart" class="activity-chart"></div></section><section class="panel"><div class="panel-heading"><h2 data-i18n="stats.confusions"></h2></div><div id="confusions"></div></section><section class="panel"><div class="panel-heading"><h2 data-i18n="stats.agreementByClass"></h2></div><div id="agreementChart" class="data-bars"></div></section></div>
+<p class="page-footnote" data-i18n="stats.note"></p>
+{% endblock %}
+{% block scripts %}<script src="/static/stats.js"></script>{% endblock %}
